@@ -1,6 +1,6 @@
 # Contributing
 
-This is a monolithic x86_64 OS.
+This is a monolithic x86_64 kernel.
 
 ## Getting Started
 

@@ -1,13 +1,10 @@
-# mangoOS
+# Stone
 
-A hobby osdev project. I intend to develop a x64 monolithic OS.
-
-> [!NOTE]
-> Once [Ripe](https://github.com/ripe-lang/ripe), a systems language I'm building, is mature enough, I plan to rewrite mangoOS in it.
+A hobby x86_64 monolithic kernel written in C that boots through Limine.
 
 ## Demo
 
-![OS](./os_demo.png)
+![Kernel booting in QEMU](./os_demo.png)
 
 ## Building
 
